@@ -1130,6 +1130,8 @@ static bool8 RockClimb_WaitJumpOnRockClimbBlob(struct Task *task, struct EventOb
 					task->tMovementDir = DIR_NORTHEAST;
 				else
 					task->tMovementDir = DIR_EAST;
+				#else
+				task->tMovementDir = DIR_EAST;
 				#endif
 				break;
 			case DIR_WEST:
@@ -1141,6 +1143,8 @@ static bool8 RockClimb_WaitJumpOnRockClimbBlob(struct Task *task, struct EventOb
 					task->tMovementDir = DIR_SOUTHWEST;
 				else
 					task->tMovementDir = DIR_WEST;
+				#else
+				task->tMovementDir = DIR_WEST;
 				#endif
 				break;
 			default:
